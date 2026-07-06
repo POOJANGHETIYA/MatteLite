@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Distribution artifacts
+dist/*.dmg
+dist/*.app
+
+# Misc
+*.moved-aside
+*.pbxuser
+!default.pbxuser
